@@ -75,7 +75,6 @@ cd reviewanalyzer
 
 
 ###2. Set Up a Virtual Environment (Recommended)
-
 ```
 python -m venv venv
 source venv/bin/activate  # On Windows, use `venv\Scripts\activate`
