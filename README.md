@@ -74,19 +74,19 @@ cd reviewanalyzer
 ```
 
 
-2. Set Up a Virtual Environment (Recommended)
+###2. Set Up a Virtual Environment (Recommended)
 
 ```
 python -m venv venv
 source venv/bin/activate  # On Windows, use `venv\Scripts\activate`
 ```
-3. Install Dependencies
+###3. Install Dependencies
 This project requires several packages. You can install them all using pip.
 
 ```
 pip install streamlit tensorflow pandas scikit-learn spacy nltk
 ```
-4. Download NLP Model Data
+###4. Download NLP Model Data
 You only need to do this once. Run Python in your terminal and execute the following commands to download the necessary spaCy and NLTK models.
 
 Python (run this py file to download)
@@ -101,7 +101,7 @@ spacy.cli.download("en_core_web_sm")
 nltk.download("wordnet")
 ```
 
-5. Run the Streamlit App
+###5. Run the Streamlit App
 You're all set! From your terminal, run the following command:
 
 ```
