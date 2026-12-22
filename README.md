@@ -69,7 +69,7 @@ You can run this app on your local machine by following these steps.
 
 ### 1. Clone the Repository
 ```
-git clone https://github.com/AbhishekNangre/reviewanalyzer.git
+git clone https://github.com/piaazyash/reviewanalyzer.git
 cd reviewanalyzer
 ```
 
